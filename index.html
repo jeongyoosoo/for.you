@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday</title>
+
+<style>
+
+body{
+margin:0;
+background:#cfe8ff;
+font-family:"Comic Sans MS",cursive;
+overflow:hidden;
+}
+
+.page{
+display:none;
+height:100vh;
+width:100vw;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+box-sizing:border-box;
+}
+
+.active{
+display:flex;
+}
+
+button{
+padding:14px 30px;
+font-size:18px;
+border:none;
+border-radius:12px;
+background:#4ea5ff;
+color:white;
+cursor:pointer;
+margin-top:20px;
+transition:0.2s;
+}
+
+button:active{
+transform:scale(0.9);
+}
+
+img{
+max-width:85%;
+}
+
+.bubble{
+background:white;
+padding:15px 20px;
+border-radius:25px;
+max-width:80%;
+margin-bottom:15px;
+box-shadow:0 5px 10px rgba(0,0,0,0.15);
+min-height:40px;
+}
+
+.gallery-big{
+width:90%;
+border-radius:12px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:8px;
+margin-top:15px;
+}
+
+.gallery-grid img{
+width:100%;
+border-radius:10px;
+}
+
+video{
+width:90%;
+border-radius:12px;
+}
+
+.classic{
+font-family:"Times New Roman",serif;
+}
+
+.letter{
+font-family:"Times New Roman",serif;
+max-width:800px;
+line-height:1.7;
+overflow-y:auto;
+height:65vh;
+padding:10px;
+text-align:left;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="musikmu.mp3">
+</audio>
+
+<!-- START -->
+
+<div class="page active" id="startPage">
+
+<button onclick="startWebsite()">Ayo Mulai!</button>
+
+</div>
+
+<!-- BEAR -->
+
+<div class="page" id="bearPage">
+
+<div class="bubble" id="chatText"></div>
+
+<img src="bear.gif">
+
+<button id="nextBear" onclick="nextPage('gallery1')" style="display:none;">Next</button>
+
+</div>
+
+<!-- GALLERY 1 -->
+
+<div class="page" id="gallery1">
+
+<h2>Our Gallery</h2>
+
+<img src="foto1.png" class="gallery-big">
+
+<p class="classic">
+25 agustus 2025, ini pertama kalinya kita ketemu. kamu ingat?
+</p>
+
+<div class="gallery-grid">
+
+<img src="foto2.png">
+<img src="foto3.png">
+<img src="foto4.png">
+<img src="foto5.png">
+<img src="foto6.png">
+<img src="foto7.png">
+
+</div>
+
+<button onclick="nextPage('gallery2')">Next</button>
+
+</div>
+
+<!-- GALLERY 2 -->
+
+<div class="page" id="gallery2">
+
+<div class="gallery-grid">
+
+<img src="foto8.png">
+<img src="foto9.png">
+<img src="foto10.png">
+<img src="foto11.png">
+<img src="foto12.png">
+<img src="foto13.png">
+<img src="foto14.png">
+<img src="foto15.png">
+<img src="foto16.png">
+<img src="foto17.png">
+<img src="foto18.png">
+<img src="foto19.png">
+
+</div>
+
+<button onclick="nextPage('videoPage')">Next</button>
+
+</div>
+
+<!-- VIDEO -->
+
+<div class="page" id="videoPage">
+
+<p>let's celebrate yourself! tonton video dibawah inii yaa ^_^</p>
+
+<video id="videoUcapan" controls>
+<source src="video.mp4">
+</video>
+
+<button onclick="nextPage('suratPage')">Next</button>
+
+</div>
+
+<!-- SURAT -->
+
+<div class="page" id="suratPage">
+
+<h2>message for u</h2>
+
+<img src="surat.gif">
+
+<button id="openBtn" onclick="nextPage('ucapan1')" style="display:none;">Open</button>
+
+</div>
+
+<!-- UCAPAN 1 -->
+
+<div class="page" id="ucapan1">
+
+<div class="letter">
+
+<p><i>for, the most person who i love</i></p>
+
+<p>
+hai, gimana kabarnya ? 
+</p>
+
+<p>
+kalau kamu sudaa bisa buka link ini berarti tandanya paket yang aku kirim sudaa sampai di kamu ya? wahhh , akuu gatauu paket ini bakal sampai kapan ke kamu.  entah bakal sampai disebelum hari ulangtahun kamu atau setelah hari ulangtahun kamu. tapii yang jelas aku nyiapin semua ini tujuannya untuk merayakan hal kecil dihari ulangtahun kamu.
+</p>
+
+<p>
+aku pernah liat satu postingan yang kamu like, postingan itu berisi tentang “dirayakan”. dari konten yang kamu like itu aku jadi tau bahwa jarang ada orang lain yang merayakan hal hal kecil tentang diri kamu , ataupun sekedar nerima bouquet dihari spesial kamu adalah hal yang tidaa pernah. dan dihari itu aku mutusin untuk jadi orang lain yang akan merayakan setiap hal kecil kamu, aku mau nunjukin kalo kamu itu pantas untuk dirayakan. mari rayakan hal hal kecil tentang kamu yang mungkin belum pernah dirayakan.
+</p>
+
+<p>
+ehmm soal hadiah nyaa maaf yaa kaloo ga seberapa , maaf belum bisa ngasih sesuatu yang mahal hehe. tapii walaupun begituu aku masih berharap semoga kamu suka dan bisa ngehargain barangnya yaaa.
+</p>
+
+<p>
+oh iyaa kamuu tauu ga, kenapa aku pakai lagu “lihat kebunku” diwebsite ini? karena dulu aku pernah bilang ke kamu , kalo ini tuh salah satu lagu favorit aku. dan aku berharap ketika kamu dengar lagu ini dimanapun kamu bakal selalu ingat aku. aku pengen kamu selalu ingat aku ketika dengar lagu ini.
+</p>
+
+<p>
+kalau dipikir pikir lucu jugaa yaa, ga nyangka pertemuan pertama kita disalah satu map roblox itu dan obrolan kecil kita dihari itu bisa ngebawa kita sejauh ini. aku seneng bisa kenal kamu sampai sekarang. makasih yaa udah mau nemenin aku yang hidupnya sepi ini. kalo kamu merasa hidup kamu gapernah berharga kamu salah. karena disini ada aku yang merasa senang dengan hadirnya kamu.
+</p>
+
+<button onclick="nextPage('ucapan2')">Next</button>
+
+</div>
+
+</div>
+
+<!-- UCAPAN 2 -->
+
+<div class="page" id="ucapan2">
+
+<div class="letter">
+
+<p>
+aku masih inget obrolan kita dimap sore kala itu. ya map sore, map yang jadi tempat pulang kita , saksi tempat kitaa banyak bertukar cerita, map paling berkesan selama aku main roblox. waktu itu kita saling bilang kalo kita benci sama kalimat “setiap pertemuan pasti ada perpisahan” . waktu itu kita berharap kalo gabakal ada perpisahan diantara kita. entah kamu masih mengharapkan hal itu atau engga, tapi yang jelas aku berharap kamu akan terus sama seperti kamu yang dulu. meskipun akhir akhir ini aku ngerasa kamu sedikit berbeda, aku ngerasa kamu ga terlalu excited lagi kayak dulu. aku ngerasa kamu sudaa mulai nyepelein aku. semoga itu cuma perasaan aku aja yaa. semoga kamu adalah orang yang akan mikir ribuan kali ketika ingin ngecewain aku. semoga kamu adalah orang yang akan mikir ribuan kali ketika akan ngebohongin aku. dan semoga kamu adalah orang yang akan mikir ribuan kali ketika akan nyakitin perasaan akuu . semogaaa yaa 
+</p>
+
+<p>
+tapii pada akhirnya , dari semua hal itu aku juga gabisa maksain perasaan kamu. satu hal yang harus kamu tau, aku beneran sayang kamu banyak banyak. tapii aku gamau kalo harus disayangi balik secara terpaksa. jadi kalau misalkan nanti kamu sudaa menemukan hal baru ataupun sudaa tidak ada lagi perasaan yang tersisa untuk aku, kamu boleh koo pergi dan mengasingkan diri dari aku. aku gapapaa. 
+</p>
+
+<p>
+ehh iyaa sampaii lupaa ucapan ulangtahunnya belum tertulis hehe,
+</p>
+
+<p>
+selamat ulang tahun sayangg.. semoga panjang umur dan sehat selaluu yaa                  dilancarkan terus rezeki nya dan segala hal nyaa, semoga kamu selalu menjadi pribadi yang baik dan bahkan lebih baik kedepannya. dan semoga segala hal baik akan terus datang ke kamu
+</p>
+
+<p>
+ehmm mungkin ituu ajaa dariii akuuu. sekaliii lagiii maaf yaaa dan semogaa kamuu sukaa dengan apa yang aku beri. babaiiii sayangggg
+</p>
+
+<p><i>from, the person who loves u</i></p>
+
+</div>
+
+</div>
+
+<script>
+
+const music=document.getElementById("bgMusic")
+
+function startWebsite(){
+
+music.play()
+
+document.getElementById("startPage").classList.remove("active")
+document.getElementById("bearPage").classList.add("active")
+
+startChat()
+
+}
+
+function nextPage(id){
+
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"))
+document.getElementById(id).classList.add("active")
+
+if(id==="suratPage"){
+
+setTimeout(()=>{
+document.getElementById("openBtn").style.display="block"
+},3000)
+
+}
+
+}
+
+const messages=[
+"hai sayangg",
+"gimana kabar kamu",
+"semoga kamu baik baik ajaa yaa",
+"aku mau nunjukin banyak hal disini",
+"jangan lupa lihat sampai habis yaa"
+]
+
+let index=0
+
+function typeWriter(text,callback){
+
+let i=0
+const chat=document.getElementById("chatText")
+chat.innerHTML=""
+
+let typing=setInterval(()=>{
+
+chat.innerHTML+=text.charAt(i)
+
+i++
+
+if(i>=text.length){
+
+clearInterval(typing)
+
+setTimeout(()=>{
+chat.innerHTML=""
+callback()
+},1500)
+
+}
+
+},80)
+
+}
+
+function startChat(){
+
+function next(){
+
+if(index<messages.length){
+
+typeWriter(messages[index],function(){
+
+index++
+
+if(index<messages.length){
+
+next()
+
+}else{
+
+document.getElementById("nextBear").style.display="block"
+
+}
+
+})
+
+}
+
+}
+
+next()
+
+}
+
+const video=document.getElementById("videoUcapan")
+
+video.addEventListener("play",()=>{
+
+music.volume=0.2
+
+})
+
+video.addEventListener("pause",()=>{
+
+music.volume=1
+
+})
+
+video.addEventListener("ended",()=>{
+
+music.volume=1
+
+})
+
+</script>
+
+</body>
+</html>
